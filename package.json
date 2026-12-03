@@ -1,9 +1,13 @@
 {
   "name": "whatsapp-group-bot",
   "version": "1.0.0",
-  "description": "WhatsApp group management bot prototype",
+  "description": "WhatsApp group management bot",
   "main": "bot.js",
   "scripts": {
     "start": "node bot.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "6.7.24",
+    "pino": "^9.6.0"
   }
 }
