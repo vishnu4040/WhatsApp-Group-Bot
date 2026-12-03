@@ -12,7 +12,4 @@ function checkMessage(message, isAdmin) {
   return "Message allowed";
 }
 
-console.log(checkMessage("Hello everyone", false));
-console.log(checkMessage("https://example.com", false));
-console.log(checkMessage("https://example.com", true));
 module.exports = { checkMessage };
