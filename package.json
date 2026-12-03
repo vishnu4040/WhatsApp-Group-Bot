@@ -1,0 +1,9 @@
+{
+  "name": "whatsapp-group-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp group management bot prototype",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  }
+}
